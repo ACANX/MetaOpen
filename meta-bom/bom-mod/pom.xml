@@ -122,7 +122,7 @@
         <oapi-sdk.version>2.9.0</oapi-sdk.version>
         <brevo.version>1.1.11</brevo.version>
         <ipinfo-api.version>3.4.1</ipinfo-api.version>
-        <longport-openapi-sdk.version>4.3.7</longport-openapi-sdk.version>
+        <longport-openapi-sdk.version>5.0.0</longport-openapi-sdk.version>
         <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
 
         <!-- BGMProvider 版本 -->
