@@ -57,7 +57,7 @@
         <commons-text.version>1.15.0</commons-text.version>
 
         <!-- JSON/序列化版本 -->
-        <jackson-annotations.version>2.22</jackson-annotations.version>
+        <jackson-annotations.version>2.23</jackson-annotations.version>
         <jackson-core-asl.version>1.9.13</jackson-core-asl.version>
         <jaxb-runtime.version>4.0.9</jaxb-runtime.version>
 
@@ -100,10 +100,10 @@
         <qiniu-java-sdk.version>7.19.0</qiniu-java-sdk.version>
 
         <!-- ByteCode 版本 -->
-        <bytebuddy.version>1.18.16</bytebuddy.version>
+        <bytebuddy.version>1.18.17</bytebuddy.version>
 
         <!-- 其他版本 -->
-        <graal-sdk.version>25.4.4.1.1</graal-sdk.version>
+        <graal-sdk.version>25.6.5.1</graal-sdk.version>
         <functions-framework.version>2.0.2</functions-framework.version>
         <jspecify.version>1.0.1</jspecify.version>
         <jakarta-servlet.version>6.1.0</jakarta-servlet.version>
@@ -119,14 +119,14 @@
 
         <!-- 第三方 SDK 版本 -->
         <java-function-invoker.version>2.0.2</java-function-invoker.version>
-        <oapi-sdk.version>2.8.7</oapi-sdk.version>
-        <brevo.version>1.1.10</brevo.version>
-        <ipinfo-api.version>3.4.0</ipinfo-api.version>
-        <longport-openapi-sdk.version>4.3.7</longport-openapi-sdk.version>
-        <bcprov-jdk18on.version>1.86</bcprov-jdk18on.version>
+        <oapi-sdk.version>2.9.0</oapi-sdk.version>
+        <brevo.version>1.1.11</brevo.version>
+        <ipinfo-api.version>3.4.1</ipinfo-api.version>
+        <longport-openapi-sdk.version>5.0.0</longport-openapi-sdk.version>
+        <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
 
         <!-- BGMProvider 版本 -->
-        <bgmprovider.version>2.0.4</bgmprovider.version>
+        <bgmprovider.version>2.0.5</bgmprovider.version>
     </properties>
 
     <modules>
@@ -445,7 +445,7 @@
                   <dependency>
                       <groupId>org.mongodb</groupId>
                       <artifactId>mongodb-driver-sync</artifactId>
-                      <version>5.13.0</version>
+                      <version>5.15.0</version>
                       <scope>compile</scope>
                   </dependency>
             <dependency>
@@ -718,7 +718,7 @@
                   <dependency>
                       <groupId>com.aliyun</groupId>
                       <artifactId>alibabacloud-oss-v2</artifactId>
-                      <version>0.6.1</version>
+                      <version>0.6.2</version>
                       <scope>compile</scope>
                   </dependency>
                   <!-- Source: https://mvnrepository.com/artifact/com.huaweicloud/esdk-obs-java -->
@@ -745,7 +745,7 @@
                   <dependency>
                       <groupId>org.mockito</groupId>
                       <artifactId>mockito-core</artifactId>
-                      <version>5.24.0</version>
+                      <version>5.25.0</version>
                       <scope>test</scope>
                   </dependency>
         </dependencies>
