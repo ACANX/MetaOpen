@@ -69,14 +69,14 @@
             <dependency>
                 <groupId>com.squareup.okhttp3</groupId>
                 <artifactId>okhttp-jvm</artifactId>
-                <version>5.5.0</version>
+                <version>5.5.1</version>
                 <scope>compile</scope>
             </dependency>
             <!-- Source: https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp -->
             <dependency>
                 <groupId>com.squareup.okhttp3</groupId>
                 <artifactId>okhttp</artifactId>
-                <version>5.5.0</version>
+                <version>5.5.1</version>
                 <scope>compile</scope>
             </dependency>
 
@@ -255,7 +255,7 @@
             <dependency>
                 <groupId>ch.qos.logback.access</groupId>
                 <artifactId>logback-access-common</artifactId>
-                <version>2.0.15</version>
+                <version>2.0.16</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
@@ -301,7 +301,7 @@
             <dependency>
                 <groupId>commons-codec</groupId>
                 <artifactId>commons-codec</artifactId>
-                <version>1.22.1</version>
+                <version>1.23.0</version>
                 <scope>compile</scope>
             </dependency>
             <!-- propertites文件读取与修改-->
@@ -373,7 +373,7 @@
             <dependency>
                 <groupId>com.alibaba.nacos</groupId>
                 <artifactId>nacos-client</artifactId>
-                <version>3.2.4</version>
+                <version>3.3.1</version>
                 <scope>compile</scope>
             </dependency>
 
@@ -410,7 +410,7 @@
             <dependency>
                 <groupId>com.google.guava</groupId>
                 <artifactId>guava</artifactId>
-                <version>33.7.1-jre</version>
+                <version>33.8.0-jre</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
@@ -1460,7 +1460,7 @@
             <dependency>
                 <groupId>org.hibernate.validator</groupId>
                 <artifactId>hibernate-validator</artifactId>
-                <version>9.1.4.Final</version>
+                <version>9.2.0.Final</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.dubbo</groupId>
@@ -1476,7 +1476,7 @@
             <dependency>
                 <groupId>io.netty</groupId>
                 <artifactId>netty-tcnative-boringssl-static</artifactId>
-                <version>2.0.84.Final</version>
+                <version>2.0.86.Final</version>
             </dependency>
 
 
@@ -1516,7 +1516,7 @@
             <dependency>
                 <groupId>org.springframework.data</groupId>
                 <artifactId>spring-data-elasticsearch</artifactId>
-                <version>6.1.1</version>
+                <version>6.2.0</version>
             </dependency>
 
             <!-- Jackson -->
@@ -1528,7 +1528,7 @@
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
                 <artifactId>jackson-annotations</artifactId>
-                <version>2.22</version>
+                <version>2.23</version>
             </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.module</groupId>
@@ -1573,7 +1573,7 @@
             <dependency>
                 <groupId>org.apache.dubbo</groupId>
                 <artifactId>dubbo-serialization-hessian2</artifactId>
-                <version>3.3.6</version>
+                <version>3.3.7</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.dubbo</groupId>
@@ -1601,14 +1601,14 @@
                   <dependency>
                       <groupId>org.springframework.ai</groupId>
                       <artifactId>spring-ai-commons</artifactId>
-                      <version>2.0.1</version>
+                      <version>2.1.0</version>
                       <scope>compile</scope>
                   </dependency>
                  <!-- Source: https://mvnrepository.com/artifact/org.springframework.ai/spring-ai-model -->
                   <dependency>
                       <groupId>org.springframework.ai</groupId>
                       <artifactId>spring-ai-model</artifactId>
-                      <version>2.0.1</version>
+                      <version>2.1.0</version>
                       <scope>compile</scope>
                   </dependency>
                  <!-- Source: https://mvnrepository.com/artifact/com.alibaba.cloud.ai/spring-ai-alibaba-core -->
@@ -1623,7 +1623,7 @@
                   <dependency>
                       <groupId>org.apache.tomcat</groupId>
                       <artifactId>tomcat-annotations-api</artifactId>
-                      <version>11.0.26</version>
+                      <version>11.0.29</version>
                       <scope>compile</scope>
                   </dependency>
 
@@ -1705,7 +1705,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
-                <version>1.8.0</version>
+                <version>1.10.1</version>
                 <configuration>
                     <updatePomFile>true</updatePomFile>
                     <flattenMode>bom</flattenMode>
