@@ -284,34 +284,34 @@
         <dependency>
         <groupId>org.apache.maven</groupId>
         <artifactId>maven-model</artifactId>
-        <version>3.10.1</version>
+        <version>3.10.2</version>
       </dependency>
         <dependency>
         <groupId>org.codehaus.plexus</groupId>
         <artifactId>plexus-utils</artifactId>
-        <version>4.1.0</version>
+        <version>4.2.0</version>
       </dependency>
         <dependency>
         <groupId>org.codehaus.plexus</groupId>
         <artifactId>plexus-xml</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
       </dependency>
         <dependency>
         <groupId>org.apache.maven</groupId>
         <artifactId>maven-core</artifactId>
-        <version>3.10.1</version>
+        <version>3.10.2</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
         <groupId>org.apache.maven</groupId>
         <artifactId>maven-plugin-api</artifactId>
-        <version>3.10.1</version>
+        <version>3.10.2</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
         <groupId>org.apache.maven</groupId>
         <artifactId>maven-compat</artifactId>
-        <version>3.10.1</version>
+        <version>3.10.2</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
@@ -609,7 +609,7 @@
         <dependency>
         <groupId>org.bouncycastle</groupId>
         <artifactId>bcprov-jdk18on</artifactId>
-        <version>1.86</version>
+        <version>1.87</version>
       </dependency>
         <dependency>
         <groupId>org.projectlombok</groupId>
@@ -627,7 +627,7 @@
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-core</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -669,25 +669,25 @@
         <dependency>
         <groupId>org.postgresql</groupId>
         <artifactId>postgresql</artifactId>
-        <version>42.7.14</version>
+        <version>42.7.15</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-core</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-clients</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
       </dependency>
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-java</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
       </dependency>
         <dependency>
         <groupId>org.apache.hadoop</groupId>
@@ -756,63 +756,63 @@
         <dependency>
         <groupId>org.apache.zookeeper</groupId>
         <artifactId>zookeeper</artifactId>
-        <version>3.9.7</version>
+        <version>3.10.0</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.springframework.security</groupId>
         <artifactId>spring-security-core</artifactId>
-        <version>7.1.2</version>
+        <version>7.2.0</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-base</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-controls</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-graphics</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-fxml</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-swing</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-web</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-media</artifactId>
-        <version>27.0.1</version>
+        <version>27.0.1.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -826,7 +826,7 @@
         <dependency>
         <groupId>org.hibernate.validator</groupId>
         <artifactId>hibernate-validator</artifactId>
-        <version>9.1.6.Final</version>
+        <version>9.2.0.Final</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -869,7 +869,7 @@
         <dependency>
         <groupId>io.projectreactor</groupId>
         <artifactId>reactor-core</artifactId>
-        <version>3.8.8</version>
+        <version>3.9.0</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -883,7 +883,7 @@
         <dependency>
         <groupId>io.micrometer</groupId>
         <artifactId>micrometer-core</artifactId>
-        <version>1.17.2</version>
+        <version>1.18.0</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
@@ -896,7 +896,7 @@
         <dependency>
         <groupId>io.micrometer</groupId>
         <artifactId>micrometer-observation</artifactId>
-        <version>1.17.2</version>
+        <version>1.18.0</version>
       </dependency>
         <dependency>
         <groupId>io.r2dbc</groupId>
@@ -922,21 +922,21 @@
         <dependency>
         <groupId>org.apache.groovy</groupId>
         <artifactId>groovy</artifactId>
-        <version>6.0.0</version>
+        <version>6.0.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.elasticsearch</groupId>
         <artifactId>elasticsearch</artifactId>
-        <version>9.5.6</version>
+        <version>9.5.7</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
         <dependency>
         <groupId>org.hibernate.orm</groupId>
         <artifactId>hibernate-core</artifactId>
-        <version>7.4.15.Final</version>
+        <version>7.4.17.Final</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -955,12 +955,12 @@
         <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-api</artifactId>
-        <version>4.52.0</version>
+        <version>4.54.0</version>
       </dependency>
         <dependency>
         <groupId>org.thymeleaf</groupId>
         <artifactId>thymeleaf</artifactId>
-        <version>3.1.5.RELEASE</version>
+        <version>3.1.7.RELEASE</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -1198,13 +1198,13 @@
         <dependency>
         <groupId>ch.qos.logback.access</groupId>
         <artifactId>logback-access-common</artifactId>
-        <version>2.0.15</version>
+        <version>2.0.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>ch.qos.logback</groupId>
         <artifactId>logback-access</artifactId>
-        <version>1.6.6</version>
+        <version>1.6.8</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -1552,107 +1552,107 @@
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-aop</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-aspects</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-beans</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context-indexer</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context-support</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-core-test</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-expression</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-instrument</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-jdbc</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-jms</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-messaging</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-orm</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-oxm</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-r2dbc</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-test</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-tx</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-web</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-webflux</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-webmvc</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-websocket</artifactId>
-        <version>7.0.10</version>
+        <version>7.1.0</version>
       </dependency>
         <dependency>
         <groupId>de.codecentric</groupId>
@@ -1687,18 +1687,18 @@
         <dependency>
         <groupId>org.springframework.security</groupId>
         <artifactId>spring-security-crypto</artifactId>
-        <version>7.1.2</version>
+        <version>7.2.0</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>org.springframework.security</groupId>
         <artifactId>spring-security-config</artifactId>
-        <version>7.1.2</version>
+        <version>7.2.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework.security</groupId>
         <artifactId>spring-security-web</artifactId>
-        <version>7.1.2</version>
+        <version>7.2.0</version>
         <exclusions>
           <exclusion>
             <groupId>org.springframework</groupId>
@@ -2299,7 +2299,7 @@
         <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-tcnative-boringssl-static</artifactId>
-        <version>2.0.85.Final</version>
+        <version>2.0.86.Final</version>
       </dependency>
         <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -2329,12 +2329,12 @@
         <dependency>
         <groupId>org.springframework.data</groupId>
         <artifactId>spring-data-commons</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
       </dependency>
         <dependency>
         <groupId>org.springframework.data</groupId>
         <artifactId>spring-data-elasticsearch</artifactId>
-        <version>6.1.2</version>
+        <version>6.2.0</version>
       </dependency>
         <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
@@ -2399,13 +2399,13 @@
         <dependency>
         <groupId>org.springframework.ai</groupId>
         <artifactId>spring-ai-commons</artifactId>
-        <version>2.0.2</version>
+        <version>2.1.0</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>org.springframework.ai</groupId>
         <artifactId>spring-ai-model</artifactId>
-        <version>2.0.2</version>
+        <version>2.1.0</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2470,23 +2470,23 @@
         <dependency>
         <groupId>ch.qos.logback</groupId>
         <artifactId>logback-core</artifactId>
-        <version>1.6.6</version>
+        <version>1.6.8</version>
       </dependency>
         <dependency>
         <groupId>ch.qos.logback</groupId>
         <artifactId>logback-classic</artifactId>
-        <version>1.6.6</version>
+        <version>1.6.8</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>ses</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>auth</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2538,7 +2538,7 @@
         <dependency>
         <groupId>org.mongodb</groupId>
         <artifactId>mongodb-driver-sync</artifactId>
-        <version>5.14.0</version>
+        <version>5.15.0</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2606,7 +2606,7 @@
         <dependency>
         <groupId>org.graalvm.sdk</groupId>
         <artifactId>graal-sdk</artifactId>
-        <version>25.5.5.0.3</version>
+        <version>25.6.5.1</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
@@ -2652,7 +2652,7 @@
         <dependency>
         <groupId>com.huaweicloud.sdk</groupId>
         <artifactId>huaweicloud-sdk-functiongraph</artifactId>
-        <version>3.1.223</version>
+        <version>3.1.225</version>
       </dependency>
         <dependency>
         <groupId>com.google.cloud.functions</groupId>
@@ -2668,12 +2668,12 @@
         <dependency>
         <groupId>io.github.longportapp</groupId>
         <artifactId>openapi-sdk</artifactId>
-        <version>4.3.7</version>
+        <version>5.0.0</version>
       </dependency>
         <dependency>
         <groupId>com.larksuite.oapi</groupId>
         <artifactId>oapi-sdk</artifactId>
-        <version>2.8.7</version>
+        <version>2.9.0</version>
       </dependency>
         <dependency>
         <groupId>com.brevo</groupId>
@@ -2688,12 +2688,12 @@
         <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-java</artifactId>
-        <version>4.52.0</version>
+        <version>4.53.0</version>
       </dependency>
         <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-remote-driver</artifactId>
-        <version>4.52.0</version>
+        <version>4.53.0</version>
       </dependency>
         <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
@@ -2708,17 +2708,17 @@
         <dependency>
         <groupId>com.huaweicloud.sdk</groupId>
         <artifactId>huaweicloud-sdk-core</artifactId>
-        <version>3.1.223</version>
+        <version>3.1.225</version>
       </dependency>
         <dependency>
         <groupId>com.huaweicloud.sdk</groupId>
         <artifactId>huaweicloud-sdk-apig</artifactId>
-        <version>3.1.223</version>
+        <version>3.1.225</version>
       </dependency>
         <dependency>
         <groupId>com.aliyun</groupId>
         <artifactId>alibabacloud-oss-v2</artifactId>
-        <version>0.6.1</version>
+        <version>0.6.2</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2741,65 +2741,65 @@
         <dependency>
         <groupId>org.mockito</groupId>
         <artifactId>mockito-core</artifactId>
-        <version>5.24.0</version>
+        <version>5.25.0</version>
         <scope>test</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>s3</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>lambda</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>cloudwatch</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>costexplorer</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>regions</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>aws-core</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sqs</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sns</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>dynamodb</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>scheduler</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sdk-core</artifactId>
-        <version>2.58.0</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>com.aliyun</groupId>
@@ -2814,18 +2814,18 @@
         <dependency>
         <groupId>org.graalvm.buildtools</groupId>
         <artifactId>native-maven-plugin</artifactId>
-        <version>1.1.18</version>
+        <version>1.1.20</version>
       </dependency>
         <dependency>
         <groupId>org.graalvm.buildtools</groupId>
         <artifactId>utils</artifactId>
-        <version>1.1.18</version>
+        <version>1.1.20</version>
         <scope>runtime</scope>
       </dependency>
         <dependency>
         <groupId>org.graalvm.buildtools</groupId>
         <artifactId>graalvm-reachability-metadata</artifactId>
-        <version>1.1.18</version>
+        <version>1.1.20</version>
         <scope>runtime</scope>
       </dependency>
     </dependencies>
@@ -2847,7 +2847,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
-                <version>1.9.0</version>
+                <version>1.10.0</version>
                 <configuration>
                     <updatePomFile>true</updatePomFile>
                     <flattenMode>bom</flattenMode>
