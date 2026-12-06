@@ -42,38 +42,38 @@
         <java.version>21</java.version>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
-        <maven.version>3.10.0</maven.version>
+        <maven.version>3.10.2</maven.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
         <maven-surefire-plugin.version>3.5.0</maven-surefire-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
-        <flatten-maven-plugin.version>1.9.0</flatten-maven-plugin.version>
+        <flatten-maven-plugin.version>1.10.1</flatten-maven-plugin.version>
         <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
 
         <deamond.version>0.1.4.9</deamond.version>
         
         
         <acanx-utils.version>0.4.2</acanx-utils.version>
-        <openjfx.version>27.0.1</openjfx.version>
+        <openjfx.version>27.0.1.1</openjfx.version>
         <javassist.version>3.33.0-GA</javassist.version>
         <aspectjweaver.version>1.9.27</aspectjweaver.version>
         <bytebuddy.version>1.18.17</bytebuddy.version>
 
-        <netty.version>4.2.20.Final</netty.version>
-        <reactor.verion>3.8.8</reactor.verion>
+        <netty.version>4.2.21.Final</netty.version>
+        <reactor.verion>3.9.0</reactor.verion>
         <protobuf-java.version>4.36.2</protobuf-java.version>
 
-        <tomcat-embed.version>11.0.27</tomcat-embed.version>
+        <tomcat-embed.version>11.0.29</tomcat-embed.version>
 
         <mysql-connector-j.version>26.10.0</mysql-connector-j.version>
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <mybatis.version>3.6.0</mybatis.version>
-        <hibernate-orm.version>7.4.15.Final</hibernate-orm.version>
+        <hibernate-orm.version>7.4.17.Final</hibernate-orm.version>
         <seata.version>2.6.0</seata.version>
 
-        <commons-lang3.version>3.21.0</commons-lang3.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
         <common-io.version>2.22.0</common-io.version>
         <commons-collections4.version>4.6.0</commons-collections4.version>
         <commons-configuration2.version>2.15.1</commons-configuration2.version>
@@ -84,41 +84,41 @@
         <mapstruct.version>1.6.3</mapstruct.version>
 
         <fastjson2.version>2.0.66</fastjson2.version>
-        <jackson.version>2.22.4</jackson.version>
+        <jackson.version>2.23.0</jackson.version>
         <jackson-annotations.version>2.23</jackson-annotations.version>
-        <jackson3.version>3.2.4</jackson3.version>
+        <jackson3.version>3.3.0</jackson3.version>
         <snakeyaml.version>2.7</snakeyaml.version>
 
         <caffeine.version>3.3.1</caffeine.version>
         <freemarker.version>2.3.35</freemarker.version>
         <jsoup.version>1.24.1</jsoup.version>
-        <hibernate-validator.version>9.1.6.Final</hibernate-validator.version>
+        <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
         <redisson.version>4.8.0</redisson.version>
 
         <slf4j.version>2.0.20</slf4j.version>
         <jspecify.version>1.0.1</jspecify.version>
 
-        <spring.version>7.0.10</spring.version>
-        <spring-security.version>7.1.2</spring-security.version>
-        <spring-boot.version>4.1.2</spring-boot.version>
+        <spring.version>7.1.0</spring.version>
+        <spring-security.version>7.2.0</spring-security.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
 
         <dubbo.version>3.3.7</dubbo.version>
-        <nacos.version>3.3.0</nacos.version>
+        <nacos.version>3.3.1</nacos.version>
 
         <lucense.version>10.6.0</lucense.version>
-        <elasticsearch.version>9.5.6</elasticsearch.version>
+        <elasticsearch.version>9.5.7</elasticsearch.version>
 
-        <flink.version>1.20.5</flink.version>
+        <flink.version>1.20.6</flink.version>
         <hadoop.version>3.5.0</hadoop.version>
 
-        <micrometer.version>1.17.2</micrometer.version>
+        <micrometer.version>1.18.0</micrometer.version>
 
-        <selenium.version>4.52.0</selenium.version>
-        <thymeleaf.version>3.1.5.RELEASE</thymeleaf.version>
+        <selenium.version>4.54.0</selenium.version>
+        <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
 
         <!-- 修复 plexus-utils 目录遍历漏洞 -->
-        <plexus-utils.version>4.1.0</plexus-utils.version>
-        <plexus-xml.version>4.2.0</plexus-xml.version>
+        <plexus-utils.version>4.2.0</plexus-utils.version>
+        <plexus-xml.version>4.2.1</plexus-xml.version>
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <junit-platform.version>6.1.3</junit-platform.version>
     </properties>
@@ -724,7 +724,7 @@
             <dependency>
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk18on</artifactId>
-                <version>1.86</version>
+                <version>1.87</version>
             </dependency>
             <dependency>
                 <groupId>org.projectlombok</groupId>
@@ -883,7 +883,7 @@
             <dependency>
                 <groupId>org.apache.zookeeper</groupId>
                 <artifactId>zookeeper</artifactId>
-                <version>3.9.7</version>
+                <version>3.10.0</version>
                 <scope>provided</scope>
                 <optional>true</optional>
             </dependency>
@@ -1052,7 +1052,7 @@
             <dependency>
                 <groupId>org.apache.groovy</groupId>
                 <artifactId>groovy</artifactId>
-                <version>6.0.0</version>
+                <version>6.0.1</version>
                 <scope>provided</scope>
                 <optional>true</optional>
             </dependency>
