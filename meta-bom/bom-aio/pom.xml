@@ -676,18 +676,18 @@
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-core</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
         <scope>provided</scope>
       </dependency>
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-clients</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
       </dependency>
         <dependency>
         <groupId>org.apache.flink</groupId>
         <artifactId>flink-java</artifactId>
-        <version>1.20.5</version>
+        <version>1.20.6</version>
       </dependency>
         <dependency>
         <groupId>org.apache.hadoop</groupId>
@@ -922,7 +922,7 @@
         <dependency>
         <groupId>org.apache.groovy</groupId>
         <artifactId>groovy</artifactId>
-        <version>6.0.0</version>
+        <version>6.0.1</version>
         <scope>provided</scope>
         <optional>true</optional>
       </dependency>
@@ -2480,13 +2480,13 @@
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>ses</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>auth</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2718,7 +2718,7 @@
         <dependency>
         <groupId>com.aliyun</groupId>
         <artifactId>alibabacloud-oss-v2</artifactId>
-        <version>0.6.1</version>
+        <version>0.6.2</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
@@ -2747,59 +2747,59 @@
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>s3</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>lambda</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>cloudwatch</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>costexplorer</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>regions</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>aws-core</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sqs</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sns</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>dynamodb</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>scheduler</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
         <scope>compile</scope>
       </dependency>
         <dependency>
         <groupId>software.amazon.awssdk</groupId>
         <artifactId>sdk-core</artifactId>
-        <version>2.57.4</version>
+        <version>2.59.16</version>
       </dependency>
         <dependency>
         <groupId>com.aliyun</groupId>
