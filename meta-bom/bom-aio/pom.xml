@@ -2596,7 +2596,7 @@
         <dependency>
         <groupId>com.tencentcloudapi</groupId>
         <artifactId>tencentcloud-sdk-java-scf</artifactId>
-        <version>3.2.6</version>
+        <version>3.2.70</version>
       </dependency>
         <dependency>
         <groupId>com.tencentcloudapi</groupId>
