@@ -61,7 +61,7 @@
         <aspectjweaver.version>1.9.27</aspectjweaver.version>
         <bytebuddy.version>1.18.17</bytebuddy.version>
 
-        <netty.version>4.2.21.Final</netty.version>
+        <netty.version>4.2.22.Final</netty.version>
         <reactor.verion>3.9.0</reactor.verion>
         <protobuf-java.version>4.37.0</protobuf-java.version>
 
