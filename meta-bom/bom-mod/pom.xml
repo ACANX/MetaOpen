@@ -59,7 +59,7 @@
         <!-- JSON/序列化版本 -->
         <jackson-annotations.version>2.23</jackson-annotations.version>
         <jackson-core-asl.version>1.9.13</jackson-core-asl.version>
-        <jaxb-runtime.version>4.0.9</jaxb-runtime.version>
+        <jaxb-runtime.version>4.0.10</jaxb-runtime.version>
 
         <!-- 数据库版本 -->
         <sqlite-jdbc.version>3.53.2.1</sqlite-jdbc.version>
