@@ -52,7 +52,7 @@ jobs:
 
       - name: LintWorkflowsWithActionlint
         # §9.6：第三方 action 固定完整 commit SHA；工具版本固定，避免 latest 漂移
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816
         with:
           version: 1.7.12
           fail-on-error: true

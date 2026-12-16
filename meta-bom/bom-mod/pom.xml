@@ -47,7 +47,7 @@
         <maven-jar-plugin.version>3.4.1</maven-jar-plugin.version>
 
         <!-- Excel/Office 版本 -->
-        <poi.version>6.0.0</poi.version>
+        <poi.version>6.0.1</poi.version>
         <easy-excel.version>4.0.3</easy-excel.version>
         <fastjson.version>2.0.66</fastjson.version>
         <fastjson2.version>2.0.66</fastjson2.version>
@@ -59,7 +59,7 @@
         <!-- JSON/序列化版本 -->
         <jackson-annotations.version>2.23</jackson-annotations.version>
         <jackson-core-asl.version>1.9.13</jackson-core-asl.version>
-        <jaxb-runtime.version>4.0.9</jaxb-runtime.version>
+        <jaxb-runtime.version>4.0.10</jaxb-runtime.version>
 
         <!-- 数据库版本 -->
         <sqlite-jdbc.version>3.53.2.1</sqlite-jdbc.version>
@@ -89,7 +89,7 @@
         <esdk-obs-java.version>3.23.9</esdk-obs-java.version>
 
         <!-- Cloud SDK 版本 -->
-        <tencentcloud-sdk-java-scf.version>3.2.6</tencentcloud-sdk-java-scf.version>
+        <tencentcloud-sdk-java-scf.version>3.2.70</tencentcloud-sdk-java-scf.version>
         <tencentcloud-sdk-java-ses.version>3.2.6</tencentcloud-sdk-java-ses.version>
         <fc-java-core.version>1.4.1</fc-java-core.version>
         <fc-java-event.version>1.2.0</fc-java-event.version>
@@ -445,7 +445,7 @@
                   <dependency>
                       <groupId>org.mongodb</groupId>
                       <artifactId>mongodb-driver-sync</artifactId>
-                      <version>5.15.0</version>
+                      <version>5.17.0</version>
                       <scope>compile</scope>
                   </dependency>
             <dependency>

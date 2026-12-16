@@ -40,7 +40,7 @@ jobs:
           # 通常会在 pom.xml 或 settings.xml 中配置 gpg 相关信息
 
       - name: ImportGPGKey
-        uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd
+        uses: crazy-max/ghaction-import-gpg@a5df6135843fedd691afbe38f541d68ee155b7fb
         with:
           # v6/v7 起输入名由 gpg-private-key 改为 gpg_private_key，写错会被静默忽略导致工作流失败（passphrase 仍为全小写无分隔符）
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}

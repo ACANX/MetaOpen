@@ -54,7 +54,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
-        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
@@ -77,7 +77,7 @@
         <maven-resources-plugin.version>3.3.1</maven-resources-plugin.version>
         <maven-shade-plugin.version>3.6.0</maven-shade-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
-        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <maven-war-plugin.version>3.4.0</maven-war-plugin.version>
         <versions-maven-plugin.version>2.17.1</versions-maven-plugin.version>
         <xml-maven-plugin.version>1.1.0</xml-maven-plugin.version>
@@ -93,7 +93,7 @@
         
 
         <!--  关系数据库-->
-        <sqlite-jdbc.version>3.54.1.0</sqlite-jdbc.version>
+        <sqlite-jdbc.version>3.55.0.0</sqlite-jdbc.version>
         <mysql-connector-j.version>9.5.0</mysql-connector-j.version>
         <mysql-connector-java.version>9.1.0</mysql-connector-java.version>
         <mysql.version>9.5.0</mysql.version>
@@ -128,7 +128,7 @@
         <spring-cloud-stream-reactive.version>2.2.1.RELEASE</spring-cloud-stream-reactive.version>
         <spring-cloud-openfeign.version>4.2.0</spring-cloud-openfeign.version>
         <spring-cloud-netflix.version>4.2.0</spring-cloud-netflix.version>
-        <spring-boot-admin.version>4.1.5</spring-boot-admin.version>
+        <spring-boot-admin.version>4.2.0</spring-boot-admin.version>
 
 
         <mybatis-spring.version>3.0.4</mybatis-spring.version>
@@ -169,7 +169,7 @@
         <!-- Jakarta EE 版本 -->
 
         <jaxb-api.version>2.3.1</jaxb-api.version>
-        <jaxb-impl.version>4.0.9</jaxb-impl.version>
+        <jaxb-impl.version>4.0.10</jaxb-impl.version>
         <javax-annotation-api.version>1.3.2</javax-annotation-api.version>
         <javax-activation-api.version>1.2.0</javax-activation-api.version>
         <javax-activation.version>1.1.1</javax-activation.version>
@@ -191,13 +191,13 @@
         <commonmark.version>0.33.0</commonmark.version>
         <cos_api.version>5.6.283</cos_api.version>
         <grpc.version>1.86.0</grpc.version>
-        <protobuf-java.version>4.36.2</protobuf-java.version>
+        <protobuf-java.version>4.37.0</protobuf-java.version>
         <protoc.version>4.33.0</protoc.version>
         <guava.version>33.8.0-jre</guava.version>
         <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
 
         <lombok.version>1.18.48</lombok.version>
-        <netty.version>4.2.21.Final</netty.version>
+        <netty.version>4.2.22.Final</netty.version>
         
         
          <!--  JSON -->
@@ -212,8 +212,8 @@
         <httpclient.version>4.5.14</httpclient.version>
         <apache.httpclient.version>4.5.14</apache.httpclient.version>
         <httpasyncclient.version>4.1.5</httpasyncclient.version>
-        <httpclient5.version>5.6.5</httpclient5.version>
-        <httpcore5.version>5.5</httpcore5.version>
+        <httpclient5.version>5.6.6</httpclient5.version>
+        <httpcore5.version>5.5.1</httpcore5.version>
         <jsoup.version>1.24.1</jsoup.version>
 
         <snakeyaml.version>2.7</snakeyaml.version>
@@ -255,13 +255,13 @@
          <micrometer.version>1.18.0</micrometer.version>
 
          <!-- Selenium 版本 -->
-        <selenium.version>4.54.0</selenium.version>
+        <selenium.version>4.55.0</selenium.version>
         <selenium-futu.version>4.39.0</selenium-futu.version>
         <selenium-devtools.version>4.41.0</selenium-devtools.version>
         <selenium-htmlunit.version>4.29.0</selenium-htmlunit.version>
 
-        <awssdk.version>2.59.16</awssdk.version>
-        <huaweicloud-sdk.version>3.1.225</huaweicloud-sdk.version>
+        <awssdk.version>2.60.4</awssdk.version>
+        <huaweicloud-sdk.version>3.1.226</huaweicloud-sdk.version>
 
         <!-- 日志依赖  -->
         <slf4j.version>2.0.18</slf4j.version>
@@ -309,7 +309,7 @@
 
         <!-- Tencent SCF 版本 -->
         <scf-java-events.version>0.0.4</scf-java-events.version>
-        <tencentcloud-sdk-java-scf.version>3.2.6</tencentcloud-sdk-java-scf.version>
+        <tencentcloud-sdk-java-scf.version>3.2.70</tencentcloud-sdk-java-scf.version>
         <tencentcloud-sdk-java-ses.version>3.1.1451</tencentcloud-sdk-java-ses.version>
 
         <!-- OSS SDK 版本 -->
