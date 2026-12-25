@@ -896,7 +896,7 @@
         <dependency>
         <groupId>io.micrometer</groupId>
         <artifactId>micrometer-observation</artifactId>
-        <version>1.18.0</version>
+        <version>1.18.1</version>
       </dependency>
         <dependency>
         <groupId>io.r2dbc</groupId>
