@@ -83,7 +83,7 @@
         <lombok.version>1.18.48</lombok.version>
         <mapstruct.version>1.6.3</mapstruct.version>
 
-        <fastjson2.version>2.0.66</fastjson2.version>
+        <fastjson2.version>2.0.67</fastjson2.version>
         <jackson.version>2.23.1</jackson.version>
         <jackson-annotations.version>2.23</jackson-annotations.version>
         <jackson3.version>3.3.1</jackson3.version>
